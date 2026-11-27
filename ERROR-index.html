@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101116">
+  <meta name="description" content="ERROR — a dark-academia mystery manhwa starring Lumo and Deep.">
+  <title>ERROR — A Manhwa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="ERROR home"><span class="brand-mark">E</span><span>ERROR<span class="brand-dot">.</span></span></a>
+    <nav>
+      <a href="#story">THE STORY</a>
+      <a href="#characters">CHARACTERS</a>
+      <a href="#read">READ</a>
+    </nav>
+    <button class="sound-btn" id="themeToggle" aria-label="Toggle reading theme" title="Toggle reading theme">◐</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> AN ORIGINAL MYSTERY MANHWA</p>
+        <h1>ERR<span>O</span>R</h1>
+        <p class="hero-subtitle">Some equations don't have a solution.<br>Some secrets shouldn't be solved.</p>
+        <div class="hero-meta"><span>PSYCHOLOGICAL MYSTERY</span><i></i><span>DARK ACADEMIA</span><i></i><span>UNIVERSITY LIFE</span></div>
+        <a class="primary-btn" href="#read">START READING <b>↘</b></a>
+      </div>
+      <div class="hero-index">VOL. 01 <span>—</span> CHAPTER 01</div>
+      <div class="vertical-note">EVERYTHING IS CONNECTED</div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <div class="section-kicker">01 / THE PREMISE</div>
+      <div class="intro-grid">
+        <h2>Two idiots.<br><em>One impossible</em><br>mystery.</h2>
+        <div class="intro-copy">
+          <p>At the prestigious <strong>Haneul University</strong>, Lumo and Deep are known for two things: being inseparable, and turning ordinary days into absolute disasters.</p>
+          <p>But when an unfamiliar message appears on a university computer, their usual chaos leads them to a case connecting students who should have nothing in common.</p>
+          <p class="muted">The first clue is hidden in plain sight. The next one might be watching them.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="characters section-wrap" id="characters">
+      <div class="section-kicker">02 / THE DUO</div>
+      <div class="character-grid">
+        <article class="character-card lumo-card">
+          <div class="character-number">01</div>
+          <div class="character-info"><p class="eyebrow">THE TROUBLEMAKER</p><h3>LUMO</h3><p class="character-age">16 YEARS OLD</p><p>Sharp-tongued, observant, stubborn. Lumo notices tiny details everyone else ignores — unless Deep is being annoying.</p><span class="character-quote">“Your brain is buffering again.”</span></div>
+        </article>
+        <article class="character-card deep-card">
+          <div class="character-number">02</div>
+          <div class="character-info"><p class="eyebrow">THE HUMAN ERROR</p><h3>DEEP</h3><p class="character-age">18 YEARS OLD</p><p>Quiet when it matters, chaotic when it doesn't. Deep acts careless, but remembers more than he lets on.</p><span class="character-quote">“At least my errors are consistent.”</span></div>
+        </article>
+      </div>
+      <p class="character-footnote">Partners in investigation. Professional enemies during study sessions.</p>
+    </section>
+
+    <section class="reader section-wrap" id="read">
+      <div class="reader-heading">
+        <div><div class="section-kicker">03 / THE WEBTOON</div><h2>Chapter <em>01</em></h2><p class="chapter-name">BOTH ARE IDIOTS</p></div>
+        <div class="chapter-status"><span class="status-dot"></span> AVAILABLE NOW <small>8 ARTWORK PANELS</small></div>
+      </div>
+      <div class="reader-toolbar">
+        <span>SCROLL TO READ</span>
+        <button id="focusMode">FOCUS MODE <span>↗</span></button>
+      </div>
+      <div class="chapter-progress"><div id="progressFill"></div></div>
+
+      <div class="story-beat"><span>HANEUL UNIVERSITY</span><span>11:47 AM</span></div>
+      <figure class="panel">
+        <img src="assets/panel-01.jpg" alt="Lumo and Deep studying in a dark university classroom, with a whiteboard full of equations." loading="lazy">
+        <figcaption><b>LUMO</b> “You wrote the wrong formula. Again.” <b>DEEP</b> “It's not wrong. It's creatively different.”</figcaption>
+      </figure>
+      <div class="narration"><span>01</span><p>At Haneul University, even a quiet study session could become a full-scale argument.</p></div>
+
+      <figure class="panel">
+        <img src="assets/panel-02.jpg" alt="Lumo points at a textbook while Deep listens in the university library." loading="lazy">
+        <figcaption><b>LUMO</b> “Look at the second line. Read it properly.” <b>DEEP</b> “I am looking. The numbers are looking back.”</figcaption>
+      </figure>
+      <div class="narration"><span>02</span><p>They had been best friends long enough to understand each other's expressions. Unfortunately, that only made the arguments faster.</p></div>
+
+      <figure class="panel">
+        <img src="assets/panel-03.jpg" alt="Lumo looks unimpressed while Deep grins beside a whiteboard reading Error: Both are idiots." loading="lazy">
+        <figcaption><b>DEEP</b> “The board agrees with me.” <b>LUMO</b> “The board says BOTH. Learn to read.”</figcaption>
+      </figure>
+      <div class="narration"><span>03</span><p>For the record, neither of them was winning.</p></div>
+
+      <figure class="panel">
+        <img src="assets/panel-04.jpg" alt="Lumo teases Deep with a notebook in a bright university library." loading="lazy">
+        <figcaption><b>LUMO</b> “I made a list of your academic crimes.” <b>DEEP</b> “You made a whole notebook?” <b>LUMO</b> “There were too many.”</figcaption>
+      </figure>
+      <div class="narration"><span>04</span><p>Then the library computer made a sound neither of them had heard before.</p></div>
+
+      <div class="story-beat"><span>THE UNIDENTIFIED FILE</span><span>11:59 AM</span></div>
+      <figure class="panel">
+        <img src="assets/panel-05.jpg" alt="Lumo and Deep stare in shock at a glowing computer screen in a dark room." loading="lazy">
+        <figcaption><b>DEEP</b> “Lumo… did you open this?” <b>LUMO</b> “No. I thought you did.”</figcaption>
+      </figure>
+      <div class="narration"><span>05</span><p>A file had appeared on the screen. No sender. No title. Only a string of student identification numbers — and one sentence.</p></div>
+      <div class="message-card"><span>UNKNOWN FILE / 00:00</span><p>“THEY WERE NEVER SUPPOSED TO MEET.”</p><small>ACCESS LOG: 7 STUDENTS FOUND</small></div>
+
+      <figure class="panel">
+        <img src="assets/panel-06.jpg" alt="Lumo and Deep examine strange symbols and the phrase Error: Both are idiots on a chalkboard." loading="lazy">
+        <figcaption><b>LUMO</b> “These symbols… they're not random.” <b>DEEP</b> “Then what are they?” <b>LUMO</b> “A pattern.”</figcaption>
+      </figure>
+      <div class="narration"><span>06</span><p>Behind the jokes and equations, someone had left a trail. Every symbol matched a place on the old campus map.</p></div>
+
+      <figure class="panel">
+        <img src="assets/panel-07.jpg" alt="Deep investigates a wall of connected student records and maps while Lumo watches." loading="lazy">
+        <figcaption><b>DEEP</b> “Seven students. Seven incidents. Same date.” <b>LUMO</b> “And someone erased the eighth name.”</figcaption>
+      </figure>
+      <div class="narration"><span>07</span><p>One name was missing from every record. Not crossed out. Not deleted. As if it had never existed.</p></div>
+
+      <figure class="panel">
+        <img src="assets/panel-08.jpg" alt="Lumo and Deep read a mysterious old book by lantern light, discovering a key clue." loading="lazy">
+        <figcaption><b>DEEP</b> “Tell me that's not a key.” <b>LUMO</b> “It's a key.” <b>DEEP</b> “Great. Where's the lock?”</figcaption>
+      </figure>
+      <div class="narration final-narration"><span>08</span><p>On the last page, written in faded ink, were four words:</p></div>
+      <div class="final-reveal"><span>THE FIRST ERROR</span><h3>WAS NOT<br>AN ACCIDENT.</h3><p>TO BE CONTINUED…</p></div>
+      <div class="end-card"><span>END OF CHAPTER 01</span><h3>Did you notice<br>the missing name?</h3><p>Somewhere in Haneul University, someone already knows they found the file.</p><a href="#home">BACK TO TOP ↑</a></div>
+    </section>
+
+    <footer><a class="brand" href="#home"><span class="brand-mark">E</span><span>ERROR<span class="brand-dot">.</span></span></a><p>AN ORIGINAL WEB MANHWA PROJECT</p><small>© 2026 ERROR. Created for storytelling.</small></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
